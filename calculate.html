@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculator</title>
+    <link rel="stylesheet" href="calculate.css">
+</head>
+<body>
+    <h1 class="txt-center">Welcome to Calculator<br>Please Calculate me!</h1>
+    <div class="container">
+        <div class="row">
+            <input class="input" type="text" id="display"/>
+        </div>
+        <div class="row">
+            <button class="button" onclick="displayclear()">C</button>
+            <button class="button" onclick="">CE</button>
+            <button class="button" onclick="">AC</button>   
+            <!-- <button class="button" onclick="">ON</button> -->
+        </div>
+        <div class="row">
+            <button class="button" onclick="valueadd('7')">7</button>
+            <button class="button" onclick="valueadd('8')">8</button>
+            <button class="button" onclick="valueadd('9')">9</button>   
+            <button class="button" onclick="valueadd('/')">/</button>
+        </div>
+        <div class="row">
+            <button class="button" onclick="valueadd('4')">4</button>
+            <button class="button" onclick="valueadd('5')">5</button>
+            <button class="button" onclick="valueadd('6')">6</button>   
+            <button class="button" onclick="valueadd('*')">*</button>
+        </div>
+        <div class="row">
+            <button class="button"  onclick="valueadd('1')">1</button>
+            <button class="button"  onclick="valueadd('2')">2</button>
+            <button class="button"  onclick="valueadd('3')">3</button>   
+            <button class="button"  onclick="valueadd('-')">-</button>
+        </div>
+        <div class="row">
+            <button class="button" onclick="valueadd('0')">0</button>
+            <button class="button" onclick="valueadd('.')">.</button>
+            <button class="button" onclick="calculate()">=</button>   
+            <button class="button" onclick="valueadd('+')">+</button>
+        </div>
+    <script src="calculate.js"></script>
+</body>
+</html>
